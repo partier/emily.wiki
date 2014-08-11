@@ -53,7 +53,7 @@ For Anaconda to work appropriately, it needs a reference to the version of Pytho
             "python_interpreter" : "C:\emily\env\Scripts\python.exe"
         }
 
-Restart Sublime once to be safe
+The pathing here must be absolute, due to restrictions in the linter inside of Anaconda. Be sure to add it to the workspace file, NOT project, as it is not checked into source control. Restart Sublime once to be safe
 
 * Don't use tabs
 
