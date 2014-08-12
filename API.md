@@ -2,15 +2,23 @@
 
 Creates a new Gatsby instance, and returns the location and ID of it
 
-Response
+		Response
 
-		URL		-	Location of new Gatsby instance
-		ID		-	Gatsby instance ID
+			gatsby_url	-	Location of new Gatsby instance
+			gatsby_id	-	Gatsby instance ID
 
 **POST - /close_game**
 
 Closes down a Gatsby instance by ID
 
-Request
+		Request
 
-		ID		-	Gatsby instance ID
+			gatsby_id	-	Gatsby instance ID
+
+**POST - /heartbeat**
+
+Called by Gatsby instances at regular intervals to denote server status
+
+		Request
+
+			secret		-	Gatsby instance secret
