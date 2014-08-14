@@ -11,3 +11,5 @@
 * Use `git push heroku <branch>` to push a branch to Heroku! It should fire up immediately after the push, and be located at `http://appname.herokuapp.com/`
 
 * To gather logs, you can use `heroku log` to view the most recent 100 lines. `heroku log --tail` will keep a running log open. More logging behavior can be specified according to the [documentation](https://devcenter.heroku.com/articles/logging)
+
+* Heroku will automatically restart the application and all dynos every time a new push is received!
