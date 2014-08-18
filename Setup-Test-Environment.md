@@ -6,7 +6,10 @@
 
 * Run `heroku login` and get all authenticated. This should add the necessary public keys to Heroku, as well as edit the git remote list to include Heroku. You can verify this with `git remote -v` and check the `heroku` URL
 
-* Run `heroku create` to create a blank app on Heroku. You can [rename](https://devcenter.heroku.com/articles/renaming-apps) it now or later.
+* IF YOU ARE CONNECTING TO AN ALREADY EXISTING APPLICATION, FOLLOW THE INSTRUCTIONS [HERE](https://devcenter.heroku.com/articles/sharing#accessing-an-app-as-a-collaborator)
+
+Otherwise, Run `heroku create` to create a blank app on Heroku. You can [rename](https://devcenter.heroku.com/articles/renaming-apps) it now or later.
+
 
 * Use `git push heroku <branch>` to push a branch to Heroku! It should fire up immediately after the push, and be located at `http://appname.herokuapp.com/`
 
