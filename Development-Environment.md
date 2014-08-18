@@ -46,7 +46,7 @@ Anaconda is a one-step Python IDE plugin for Sublime. In Sublime press *Ctrl + S
 
 * Enable Anaconda
 
-For Anaconda to work appropriately, it needs a reference to the version of Python to use. Edit *gatsby.sublime-project* to include:
+For Anaconda to work appropriately, it needs a reference to the version of Python to use. Edit *gatsby.sublime-workspace* to include:
 
         "settings" : 
         {
