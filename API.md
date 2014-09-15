@@ -14,11 +14,3 @@ Closes down a Gatsby instance by ID
 		Request
 
 			gatsby_id	-	Gatsby instance ID
-
-**POST - /heartbeat**
-
-Called by Gatsby instances at regular intervals to denote server status
-
-		Request
-
-			secret		-	Gatsby instance secret
