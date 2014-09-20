@@ -1,16 +1,14 @@
-**GET - /new_game**
+##/card
 
-Creates a new Gatsby instance, and returns the location and ID of it
+**GET**
 
-		Response
+Retrieves a new card
 
-			gatsby_url	-	Location of new Gatsby instance
-			gatsby_id	-	Gatsby instance ID
+Response:
 
-**POST - /close_game**
-
-Closes down a Gatsby instance by ID
-
-		Request
-
-			gatsby_id	-	Gatsby instance ID
+key|type|value
+---|----|-----
+title|`string`|Title of card
+body|`string`|Body copy of card
+help|`string`|Help/flavor copy of the card
+type|`string`|Behavior type of card
