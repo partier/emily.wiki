@@ -1,6 +1,6 @@
 ##/card
 
-**GET**
+###GET
 
 Retrieves a new card
 
