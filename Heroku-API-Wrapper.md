@@ -1,4 +1,0 @@
-Emily needs a wrapper to handle the Heroku API. The current 'official' [Heroku.py](https://github.com/heroku/heroku.py) python wrapper unfortunately uses the [Heroku API v2](https://legacy-api-docs.herokuapp.com/) and not the newer [Heroku API v3](https://devcenter.heroku.com/articles/platform-api-reference). It looks like our best bet is to roll the wrapper forward to the new API, or find another v3 compatible Python wrapper.
-
-
-I've forked the original over to [here](https://github.com/BlueRyth/heroku.py), and will update Emily's pip requirements accordingly. I'll point the pip requirements at the HEAD, so we'll keep pulling latest. Any changes to Heroku.py need to occur there. We'll try to merge upstream with the original later.
