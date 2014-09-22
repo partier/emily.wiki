@@ -7,5 +7,3 @@ Need help getting set up? Visit [Development Environment](wiki/Development-Envir
 [Database](wiki/Database)
 
 [Environment Variables](wiki/Environment-Variables)
-
-Here's the Heroku API sitch: [Heroku API Wrapper](wiki/Heroku-API-Wrapper)
