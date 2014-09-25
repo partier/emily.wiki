@@ -1,1 +1,1 @@
-# Zachary added a custom footer!
+This is the documentation for the Partier server. To view documentation on the game itself, refer to the [Partier game wiki](https://github.com/partier/partier.github.io/wiki).
