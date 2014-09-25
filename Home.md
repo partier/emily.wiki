@@ -1,9 +1,11 @@
-Welcome to the emily wiki!
+# Hi! I'm Emily!
 
-Need help getting set up? Visit [Development Environment](wiki/Development-Environment), or [Setup Test Environment](wiki/Setup-Test-Environment)
+## Setting Up
 
-[API](wiki/API)
+Need help getting set up? Visit [Development Environment](wiki/Development-Environment), or [Setup Test Environment](wiki/Setup-Test-Environment).
 
-[Database](wiki/Database)
+## Resources
 
-[Environment Variables](wiki/Environment-Variables)
+- [API](wiki/API)
+- [Database](wiki/Database)
+- [Environment Variables](wiki/Environment-Variables)
