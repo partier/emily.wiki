@@ -18,7 +18,7 @@ type|`string`|Behavior type of card
 
 ###GET
 
-Retrieves card with specified card id. `card_id` is a url-safe base64 encoded UUID.
+Retrieves card with specified card id. `card_b64_uuid` is a url-safe base64 encoded UUID.
 
 Response:
 
