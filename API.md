@@ -14,7 +14,7 @@ body|`string`|Body copy of card
 help|`string`|Help/flavor copy of the card
 type|`string`|Behavior type of card
 
-##/card/<card_b64_uuid>
+##/card/\<card_b64_uuid\>
 
 ###GET
 
