@@ -34,4 +34,4 @@ type|`string`|Behavior type of card
 
 ###GET
 
-Redirects to a randomly select `/card/<card_b57_uuid\` endpoint. Used to test client redirection behaviors.
+Redirects to a randomly select `/card/<card_b57_uuid>` endpoint. Used to test client redirection behaviors.
