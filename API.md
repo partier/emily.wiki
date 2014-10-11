@@ -42,8 +42,3 @@ body|`string`|Body copy of card
 help|`string`|Help/flavor copy of the card
 type|`string`|Behavior type of card
 
-##/redirect
-
-###GET
-
-Redirects to a randomly select `/card/<card_b57_uuid>` endpoint. Used to test client redirection behaviors.
