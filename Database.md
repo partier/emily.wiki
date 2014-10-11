@@ -18,7 +18,7 @@ Listing of all operating Gatsby instances.
 key|type|value
 ---|----|-----
 `id`|`uuid`|Gatsby UUID
-`uesr_table`|`varchar`|Name of table containing instance user data
+`table_name`|`varchar`|Name of table containing instance user data
 
 Will contain data about game rules et as well
 
