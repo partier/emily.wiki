@@ -22,9 +22,9 @@ key|type|value
 
 Will contain data about game rules et as well
 
-##`gatsby_users_<b57_uuid>`
+##`gatsby_users_<uuid>`
 
-Current user and card list for Gatsby instance `<b57_uuid>`
+Current user and card list for Gatsby instance `<uuid>`
 
 key|type|value
 ---|----|-----
