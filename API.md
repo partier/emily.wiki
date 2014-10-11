@@ -1,3 +1,13 @@
+#Headers
+
+Clients are expected to provide the following headers in all requests to server
+
+key|value
+---|-----
+`Authorization`|Base64 encoding of user's UUID
+`Accept`|`application/json; version=1`
+`User-Agent`|Agent identification for tracking
+
 ##/card
 
 ###GET
