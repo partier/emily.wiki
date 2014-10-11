@@ -6,7 +6,7 @@ key|value
 ---|-----
 `Authorization`|Base64 encoding of user's UUID
 `Accept`|`application/json; version=1`
-`User-Agent`|Agent identification for tracking
+`User-Agent`|Agent identification for tracking (e.g. `Tesla/1.0`)
 
 #Endpoints
 
