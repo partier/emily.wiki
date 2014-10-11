@@ -8,6 +8,8 @@ key|value
 `Accept`|`application/json; version=1`
 `User-Agent`|Agent identification for tracking
 
+#Endpoints
+
 ##/card
 
 ###GET
