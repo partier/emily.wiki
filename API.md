@@ -70,3 +70,29 @@ Retrieves Gatsby instance with specified id
 key|type|value
 ---|----|-----
 tbd|tbd|tbd
+
+##/gatsby/\<gatsby_b57_uuid\>/users
+
+###POST
+
+Adds user to the gatsby instance
+
+Request:
+
+key|type|value
+---|----|-----
+id|`uuid`|ID of user
+
+Response:
+
+On success, 201. `Location` header contains location of new user URI.
+
+##/gatsby/\<gatsby_b57_uuid\>/users/\<user_b57_uuid\>
+
+###DELETE
+
+Removes user from the gatsby instance
+
+Request:
+
+No body is required or parsed in the request.
