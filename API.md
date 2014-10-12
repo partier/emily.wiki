@@ -71,6 +71,10 @@ key|type|value
 ---|----|-----
 tbd|tbd|tbd
 
+###DELETE
+
+Removes Gatsby instance with specified id. Only called by owner client and Gatsby workers.
+
 ##/gatsby/\<gatsby_b57_uuid\>/users
 
 ###POST
@@ -92,7 +96,3 @@ On success, 201. `Location` header contains location of new user URI.
 ###DELETE
 
 Removes user from the gatsby instance
-
-Request:
-
-No body is required or parsed in the request.
