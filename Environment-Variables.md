@@ -2,13 +2,7 @@ The main configuration of Heroku apps is setup using the environment variables. 
 
 |Variable|Description|
 |--------|-----------|
-|`HEROKU_API_KEY`|API key necessary to control Gatsby instances|
-|`GATSBY_APP_NAME`|Name of the Gatsby app to use with this instance|
-|`EMILY_URL`|URL for this Emily instance|
-|`DB_HOST`|Database host|
-|`DB_PORT`|Database port (should always be 5432, but just in case)|
-|`DB_NAME`|Database name|
-|`DB_USER`|Database user|
-|`DB_PASSWORD`|Database password|
+|`DATABASE_URL`|Database connection URL. Automagically provided by Heroku|
+|`WEB_CONCURRENCY`|Number of sub-routines available to Gunicorn|
 
 These are accessed through the `os.environ` dictionary in Python
