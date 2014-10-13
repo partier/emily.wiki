@@ -1,3 +1,7 @@
+#Development
+
+The development API can be accessed at `http://partier-emily-dev.herokuapp.com/`
+
 #Headers
 
 Clients are expected to provide the following headers in all requests to server
