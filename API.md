@@ -14,7 +14,7 @@ key|value
 
 #Endpoints
 
-##/card
+##`/card`
 
 ###GET
 
