@@ -30,11 +30,11 @@ body|`string`|Body copy of card
 help|`string`|Help/flavor copy of the card
 type|`string`|Behavior type of card
 
-##/card/\<b57id\>
+##/card/\<c_b57\>
 
 ###GET
 
-Retrieves card with specified card id. `b57id` is a url-safe base57 encoded UUID.
+Retrieves card with specified card id. `c_b57` is a url-safe base57 encoded UUID.
 
 Response:
 
@@ -65,11 +65,11 @@ key|type|value
 uuid|`uuid`|Gatsby instance UUID
 b57id|`string`|Base57 encoding of UUID, used as URI
 
-##/gatsby/\<b57id\>
+##/gatsby/\<g_b57\>
 
 ###GET
 
-Retrieves Gatsby instance with specified id
+Retrieves Gatsby instance with specified id. `g_b57` is a url-safe base57 encoded UUID.
 
 Response:
 
@@ -81,11 +81,11 @@ tbd|tbd|tbd
 
 Removes Gatsby instance with specified id. Only called by owner client and Gatsby workers.
 
-##/gatsby/\<b57id\>/users
+##/gatsby/\<g_b57\>/users
 
 ###POST
 
-Adds user to the gatsby instance
+Adds user to the gatsby instance. `g_b57` is a url-safe base57 encoded UUID.
 
 Request:
 
@@ -97,7 +97,7 @@ Response:
 
 On success, 201. `Location` header contains location of new user URI.
 
-##/gatsby/\<b57id\>/users/\<user_b57id\>
+##/gatsby/\<g_b57\>/users/\<u_b57\>
 
 ###DELETE
 
