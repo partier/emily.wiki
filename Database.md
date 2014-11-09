@@ -29,7 +29,6 @@ Current user and card list for Gatsby instance `<uuid>`
 key|type|value
 ---|----|-----
 `uuid`|`uuid`|User UUID
-`pending_card`|`uuid`|UUID of user's pending card
-`last_seen`|`uuid`|UUID of last card user has confirmed viewing
-`last_seen_time`|`timestamptz`|Last time user confirmed viewing card
-`heartbeat`|`timestamptz`|Last time of user heartbeat
+`next_card`|`uuid`|UUID of user's pending card
+`current_card`|`uuid`|UUID of last card user has confirmed viewing
+`last_seen`|`timestamptz`|Last time user confirmed viewing card
