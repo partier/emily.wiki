@@ -8,7 +8,7 @@ Clients are expected to provide the following headers in all requests to server
 
 key|value
 ---|-----
-`Authorization`|Base64 encoding of user's UUID
+`Authorization`|Base64 encoding of user's UUID (Proper Auth tbd)
 `Accept`|`application/json; version=1`
 `User-Agent`|Agent identification for tracking (e.g. `Tesla/1.0`)
 
