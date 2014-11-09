@@ -24,7 +24,7 @@ Response:
 
 key|type|value
 ---|----|-----
-id|`string`|UUID of card
+uuid|`string`|UUID of card
 title|`string`|Title of card
 body|`string`|Body copy of card
 help|`string`|Help/flavor copy of the card
@@ -40,7 +40,7 @@ Response:
 
 key|type|value
 ---|----|-----
-id|`string`|UUID of card
+uuid|`string`|UUID of card
 title|`string`|Title of card
 body|`string`|Body copy of card
 help|`string`|Help/flavor copy of the card
@@ -62,7 +62,7 @@ On success, 201. `Location` header contains location of new Gatsby instance.
 
 key|type|value
 ---|----|-----
-uuid|`uuid`|Gatsby instance UUID
+uuid|`string`|Gatsby instance UUID
 b57id|`string`|Base57 encoding of UUID, used as URI
 
 ##/gatsby/\<g_b57\>
