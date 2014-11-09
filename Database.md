@@ -6,7 +6,7 @@ Base repository of all card data utilized by all games.
 
 key|type|value
 ---|----|-----
-`id`|`uuid`|Card UUID
+`uuid`|`uuid`|Card UUID
 `title`|`varchar`|Title copy of card
 `help`|`varchar`|Help copy of card
 `type`|`varchar`|Type of card
@@ -17,7 +17,7 @@ Listing of all operating Gatsby instances.
 
 key|type|value
 ---|----|-----
-`id`|`uuid`|Gatsby UUID
+`uuid`|`uuid`|Gatsby UUID
 `table_name`|`varchar`|Name of table containing instance user data
 
 Will contain data about game rules et as well
@@ -28,7 +28,7 @@ Current user and card list for Gatsby instance `<uuid>`
 
 key|type|value
 ---|----|-----
-`id`|`uuid`|User UUID
+`uuid`|`uuid`|User UUID
 `pending_card`|`uuid`|UUID of user's pending card
 `last_seen`|`uuid`|UUID of last card user has confirmed viewing
 `last_seen_time`|`timestamptz`|Last time user confirmed viewing card
