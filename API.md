@@ -91,7 +91,7 @@ Request:
 
 key|type|value
 ---|----|-----
-id|`uuid`|ID of user
+uuid|`uuid`|ID of user
 
 Response:
 
