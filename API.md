@@ -30,11 +30,11 @@ body|`string`|Body copy of card
 help|`string`|Help/flavor copy of the card
 type|`string`|Behavior type of card
 
-##/card/\<c_b64\>
+##/card/\<c_b57\>
 
 ###GET
 
-Retrieves card with specified card id. `c_b64` is a url-safe base64 encoded UUID.
+Retrieves card with specified card id. `c_b57` is a url-safe base64 encoded UUID.
 
 Response:
 
@@ -65,7 +65,7 @@ key|type|value
 uuid|`string`|Gatsby instance UUID
 b57id|`string`|Base57 encoding of UUID, used as URI
 
-##/gatsby/\<g_b64\>
+##/gatsby/\<g_b57\>
 
 ###GET
 
@@ -81,7 +81,7 @@ tbd|tbd|tbd
 
 Removes Gatsby instance with specified id. Only called by owner client and Gatsby workers.
 
-##/gatsby/\<g_b64\>/users
+##/gatsby/\<g_b57\>/users
 
 ###POST
 
@@ -97,8 +97,12 @@ Response:
 
 On success, 201. `Location` header contains location of new user URI.
 
-##/gatsby/\<g_b64\>/users/\<u_b64\>
+##/gatsby/\<g_b57\>/users/\<u_b57\>
 
 ###DELETE
 
 Removes user from the gatsby instance
+
+# Notes
+
+The Emily API utilizes Base57 to facilitate web-safe encoding. Base64 has a nasty habit of leaving `==` trailing after encoding a UUID, and WSGI's have a nasty habit of encoding those as `%3D`. To simplify, Base57 reduces the encoded alphabet to exclude any web-encoded characters.
