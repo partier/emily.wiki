@@ -11,6 +11,16 @@ key|type|value
 `help`|`varchar`|Help copy of card
 `type`|`varchar`|Type of card
 
+##`users`
+
+Global user data.
+
+key|type|value
+---|----|-----
+`uuid`|`uudi`|User UUID
+`password`|`bit[512]`|Hash of user salt + password
+`salt`|`bit[512]`|User unique salt
+
 ##`gatsbys`
 
 Listing of all operating Gatsby instances.
