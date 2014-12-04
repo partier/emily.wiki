@@ -18,7 +18,7 @@ Global user data.
 key|type|value
 ---|----|-----
 `uuid`|`uudi`|User UUID
-`password`|`bit[512]`|Hash of user salt + password
+`pass`|`bit[512]`|Hash of user salt + password
 `salt`|`bit[512]`|User unique salt
 
 ##`gatsbys`
