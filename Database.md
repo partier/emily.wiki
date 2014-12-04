@@ -17,7 +17,8 @@ Global user data.
 
 key|type|value
 ---|----|-----
-`uuid`|`uudi`|User UUID
+`uuid`|`uuid`|User UUID
+`email`|`varchar`|User e-mail
 `pass`|`bit[512]`|Hash of user salt + password
 `salt`|`bit[512]`|User unique salt
 
