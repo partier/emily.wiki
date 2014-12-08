@@ -19,8 +19,7 @@ key|type|value
 ---|----|-----
 `uuid`|`uuid`|User UUID
 `email`|`varchar`|User e-mail
-`pass`|`bit[512]`|Hash of user salt + password
-`salt`|`bit[512]`|User unique salt
+`hashed_pass`|`varchar`|Hashed user password (salt internal to bcrypt)
 
 ##`gatsbys`
 
