@@ -8,6 +8,7 @@ key|type|value
 ---|----|-----
 `uuid`|`uuid`|Card UUID
 `title`|`varchar`|Title copy of card
+`body`|`varchar`|Body copy of card
 `help`|`varchar`|Help copy of card
 `type`|`varchar`|Type of card
 
