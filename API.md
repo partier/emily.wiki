@@ -46,6 +46,29 @@ body|`string`|Body copy of card
 help|`string`|Help/flavor copy of the card
 type|`string`|Behavior type of card
 
+##/user
+
+###POST
+
+Create a new user from e-mail and password.
+
+Request:
+
+key|type|value
+---|----|-----
+email|`string`|E-mail of user account
+password|`string|Password of user account
+
+Response:
+
+key|type|value
+---|----|-----
+uuid|`string`|UUID of user account
+
+Notes:
+
+If user e-mail already exists and password matches existing user password, no user is created but the UUID of the existing user is returned.
+
 ##/gatsby
 
 ###POST
