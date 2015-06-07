@@ -19,8 +19,10 @@ Global user data.
 key|type|value
 ---|----|-----
 `uuid`|`uuid`|User UUID
-`email`|`varchar`|User e-mail
+`email_addr`|`varchar`|User e-mail
 `hashed_pass`|`varchar`|Hashed user password (salt internal to bcrypt)
+
+Can't use `email` due to reservations in Postgres
 
 ##`gatsbys`
 
