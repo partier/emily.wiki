@@ -67,7 +67,7 @@ uuid|`string`|UUID of user account
 
 Notes:
 
-If user e-mail already exists and password matches existing user password, no user is created but the UUID of the existing user is returned.
+If user e-mail already exists and password matches existing user password, no user is created but the UUID of the existing user is returned. If e-mail exists but password doesn't match, returns 400.
 
 ##/gatsby
 
