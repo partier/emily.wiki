@@ -10,6 +10,7 @@ key|value
 ---|-----
 `Authorization`|String following `user_uuid:password` pattern
 `Accept`|`application/json; version=1`
+`Content-Type`|`application/json'
 `User-Agent`|Agent identification for tracking (e.g. `Tesla/1.0`)
 
 #Endpoints
